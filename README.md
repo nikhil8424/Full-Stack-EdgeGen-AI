@@ -8,6 +8,7 @@ EdgeGen AI is a local functional-testing platform for academic demonstrations. I
 
 Use Python 3.12 or 3.13 and Node.js 20 or newer. From the repository root, run these commands in PowerShell.
 
+
 ```powershell
 python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
@@ -134,5 +135,6 @@ The smoke test starts local servers, creates a temporary project, generates data
 - Gemini requires a valid key and network access. Live Gemini calls were not verified without credentials.
 - Demo application records are in memory. Project history and execution evidence persist in SQLite.
 - PDF uses a standard Latin font and substitutes unsupported characters. JSON preserves full Unicode.
-#   F u l l - S t a c k - E d g e G e n - A I  
+#   F u l l - S t a c k - E d g e G e n - A I 
+ 
  
