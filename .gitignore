@@ -1,0 +1,15 @@
+.venv/
+.deps/
+.uv-cache/
+.python/
+node_modules/
+dist/
+__pycache__/
+.pytest_cache/
+.hypothesis/
+.env
+*.db
+*.db-shm
+*.db-wal
+*.pyc
+*.tsbuildinfo
